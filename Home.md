@@ -1,7 +1,11 @@
 Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 
-### NOTICE
+### NOTICE 1
+You'll need a working SD-card in order to install the firmware successfully. Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
+
+### NOTICE 2
 Before updating the firmware: Ensure that your wrote down your current offset data.
+
 After the update: 
 
 1. Clear EEPROM data: Settings -> Set hotend offset -> Initialize EEPROM
@@ -9,6 +13,7 @@ After the update:
 1. Enter Z-Offset: Settings -> Levelling -> Enter documented Z offset -> Save
 1. Run Auto-Levelling -> Save
 
+Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
 
 ### More documentation to be added later...
 
