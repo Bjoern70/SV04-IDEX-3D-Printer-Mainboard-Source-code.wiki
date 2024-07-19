@@ -1,12 +1,13 @@
 Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 
-### NOTICE 1
-You'll need a working SD-card in order to install the firmware successfully. Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
+> [!NOTE]
+> You'll need a working SD-card in order to install the firmware successfully. 
+> Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
 
-### NOTICE 2
-Before updating the firmware: Ensure that your wrote down your current offset data.
+> [!IMPORTANT]
+> Before updating the firmware: Ensure that your wrote down your current offset data.
 
-After the update: 
+### After the update: 
 
 1. Clear EEPROM data: Settings -> Set hotend offset -> Initialize EEPROM
 1. Enter documented X & Y offset data -> Save
@@ -17,9 +18,9 @@ Ensure that you have installed the matching [display software](https://github.co
 
 ### So what does this colorful screen mean?
 
-This firmware uses 64 probing points in order to compensate uneven printbeds. 
-Let's start with the process of leveling:
+This firmware uses 64 probing points in order to compensate uneven printbeds. But let's start with the process of leveling:
 1. Preheat the printbed to the bed temperature for the next filament to be used.
+
 
 ### More documentation to be added later...
 
