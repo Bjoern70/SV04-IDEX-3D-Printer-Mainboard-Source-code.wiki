@@ -10,10 +10,16 @@ After the update:
 
 1. Clear EEPROM data: Settings -> Set hotend offset -> Initialize EEPROM
 1. Enter documented X & Y offset data -> Save
-1. Enter Z-Offset: Settings -> Levelling -> Enter documented Z offset -> Save
-1. Run Auto-Levelling -> Save
+1. Enter Z-Offset: Settings -> Leveling -> Enter documented Z offset -> Save
+1. Run Auto-Leveling -> Save
 
 Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
+
+### So what does this colorful screen mean?
+
+This firmware uses 64 probing points in order to compensate uneven printbeds. 
+Let's start with the process of leveling:
+1. Preheat the printbed to the bed temperature for the next filament to be used.
 
 ### More documentation to be added later...
 
