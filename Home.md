@@ -14,7 +14,8 @@ Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 1. Enter Z-Offset: Settings -> Leveling -> Enter documented Z offset -> Save
 1. Run Auto-Leveling -> Save
 
-Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
+> [!IMPORTANT]
+> Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
 
 ### So what does this colorful screen mean?
 
