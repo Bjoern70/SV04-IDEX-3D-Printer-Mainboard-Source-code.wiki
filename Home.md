@@ -21,7 +21,8 @@ Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 ### So what does this colorful screen mean?
 
 This firmware uses 64 probing points in order to compensate uneven print beds. But let's start with the process of leveling:
-1. Preheat the print bed to the bed temperature for the next filament to be used: ![Doku_1](https://github.com/user-attachments/assets/8bdc3171-4ba3-4d4f-836a-d753568f2611)
+1. Preheat the print bed to the bed temperature for the next filament to be used: 
+![Doku_1](https://github.com/user-attachments/assets/8bdc3171-4ba3-4d4f-836a-d753568f2611)
 
 1. Adjust the corners using tramming: After measuring the center and all four corners of the print bed the display will inform on how to turn the respective height adjustment wheels below the print bed in order to get a plain print bed. Repeat tramming until all corners are plain.
 1 min = 60 sec = one full turn
