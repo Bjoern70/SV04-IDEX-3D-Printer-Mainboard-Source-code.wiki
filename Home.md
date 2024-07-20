@@ -18,12 +18,11 @@ Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 > [!IMPORTANT]
 > Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
 
-### What does this colorful screen mean?
+### What does this colorful Mesh-view mean?
 
-This firmware uses 64 probing points in order to compensate uneven print beds. 
+This firmware uses 64 probing points in order to compensate uneven print beds. Let's explain this in the context of the leveling procedure:
 
-Let's explain this in the context of the leveling procedure:
-| Step | Instruction / Information | Display&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
+| Step&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Instruction / Information | Display&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 :----- | :--- | :--------------------------
 Step 1 | First of all preheat the hot-bed to the temperature for the next filament to be used: <br> From the Main screen go to the Temp screen | ![1-1](https://github.com/user-attachments/assets/59411bae-6296-4f5f-bb4b-02911fb013e2) 
 Step 2 | Go to Hot-bed screen | ![2-15](https://github.com/user-attachments/assets/f90bf98e-203b-45ae-be2a-c9d20d4caa21)
@@ -33,11 +32,11 @@ Step 6 | Go to Settings screen | ![5-1](https://github.com/user-attachments/asse
 Step 7 | Go to Leveling screen | ![6-21](https://github.com/user-attachments/assets/1a1e0875-2d85-43e6-aaa0-8dfdc72605db)
 Step 8 | Go to Tramming. <br>The printer will measure the center point and all four corners of the hot-bed. | ![7-22](https://github.com/user-attachments/assets/74d36e3e-183c-4b17-a3b3-b2295dc32d7b)
 Step 9 | The display will inform you on how to turn the respective height adjustment wheels <br> below the hot-bed in order to get it adjusted horizontally. <br> 1 min means 60 secs, which is a full turn. <br>CW means clockwise, CCW means counter-clockwise. <br> Repeat tramming until all corners are plain. | ![8-57](https://github.com/user-attachments/assets/b71d71d8-f2ba-4362-bdcb-f468212f067a)
-Step 10 | Return to Leveling screen | ![9-57](https://github.com/user-attachments/assets/680c7ff8-6430-47c2-953b-93737550a3ae)
+Step 10 | Return to Leveling screen | ![9-57](https://github.com/user-attachments/assets/b534f032-af1f-4bfd-8618-9e7c4b014ef2)
 Step 11 | Go to Auto-Leveling | ![10-22](https://github.com/user-attachments/assets/12922a67-a6c4-4cff-abb3-6e5f6d9e5737)
-Step 12 | The printer will probe all 64 measuring points. This will take a while.| ![11-38](https://github.com/user-attachments/assets/402cb70f-1bc1-403e-9ff0-ecd5afd421e9)
-Step 13 | Finally the probing results are displayed. The image shows my hot-bed: <br> Each colored rectangle corresponds to a probe point on the hot-bed. <br> The numerical value is the measured height deviation to the center of the hot-bed. <br> Red colors indicate positive deviations, i.e. points that are higher than the center. <br> Green colors indicate negative deviations, i.e. points below the center. <br> The brighter a color is displayed, the greater the amount of height deviation. <br> The geometry of the print bed could be optimized by using a different print plate, <br> but this is not necessary, because the Marlin firmware will compensate measured deviations within the first 2mm of printing. | 
-![12-81](https://github.com/user-attachments/assets/b1599a5b-b19b-498f-b4f5-d017573f7d13)
+Step 12 | The printer will probe all 64 measuring points. This will take a while. | ![11-38](https://github.com/user-attachments/assets/402cb70f-1bc1-403e-9ff0-ecd5afd421e9)
+Step 13 | Finally the probing results are displayed. The image shows my hot-bed: <br> Each colored rectangle corresponds to a probe point on the hot-bed. <br> The numerical value is the measured height deviation to the center of the hot-bed. <br> Red colors indicate positive deviations, i.e. points that are higher than the center. <br> Green colors indicate negative deviations, i.e. points below the center. <br> The brighter a color is displayed, the greater the amount of height deviation. <br> The geometry of the print bed could be optimized by using a different print plate, <br> but this is not necessary, because the Marlin firmware will compensate measured <br> deviations within the first 2mm of printing.  <br>  <br> Continue to Leveling screen| ![12-81](https://github.com/user-attachments/assets/5bd5c06f-bc1b-4e9a-ab86-9b673db146dc)
+Step 14 | One important thing left to do is to store the measured values into the EEPROM so that they can be retained after switching off the printer. | ![13-22](https://github.com/user-attachments/assets/6037889c-37c7-4fb2-9cf5-fcadeedd7cf8)
 
 
 
