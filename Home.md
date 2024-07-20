@@ -26,8 +26,7 @@ This firmware uses 64 probing points in order to compensate uneven print beds. B
 
 1. Adjust the corners using tramming: After measuring the center and all four corners of the print bed the display will inform on how to turn the respective height adjustment wheels below the print bed in order to get a plain print bed. Repeat tramming until all corners are plain.
 1 min = 60 sec = one full turn
-CW = clockwise
-CCW = leftwise)
+CW = clockwise , CCW = leftwise)
 ![Doku_57](https://github.com/user-attachments/assets/c87fb433-0dc0-4548-b5fa-c9824ea09ef9)
 
 ### More documentation to be added later...
