@@ -18,18 +18,37 @@ Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 > [!IMPORTANT]
 > Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
 
-### So what does this colorful screen mean?
+### What does this colorful screen mean?
 
-This firmware uses 64 probing points in order to compensate uneven print beds. But let's start with the process of leveling:
-1. Preheat the print bed to the bed temperature for the next filament to be used: 
+This firmware uses 64 probing points in order to compensate uneven print beds. Let's explain this in the context of leveling:
+1. Preheat the hot-bed to the temperature for the next filament to be used: 
+Step 1: From the main screen go to Temp screen
+![1-1](https://github.com/user-attachments/assets/59411bae-6296-4f5f-bb4b-02911fb013e2)
 
-![Doku_1](https://github.com/user-attachments/assets/8bdc3171-4ba3-4d4f-836a-d753568f2611)
+Step 2: Go to Hot-bed screen
+![2-15](https://github.com/user-attachments/assets/f90bf98e-203b-45ae-be2a-c9d20d4caa21)
 
-2. Adjust the corners using tramming: After measuring the center and all four corners of the print bed the display will inform on how to turn the respective height adjustment wheels below the print bed in order to get a plain print bed. Repeat tramming until all corners are plain.
-1 min = 60 sec = one full turn 
-CW = clockwise , CCW = leftwise) 
+Step 3+4: Enter the temperature for the next filament to be used e.g. 60°C and return to temp screen
+![3-18](https://github.com/user-attachments/assets/819aa3bc-cd0a-47c8-96f8-e50fe87fb8d3)
 
-![Doku_57](https://github.com/user-attachments/assets/c87fb433-0dc0-4548-b5fa-c9824ea09ef9)
+Step 5: Return to main screen
+![4-15](https://github.com/user-attachments/assets/3cbaa456-6bbb-4c70-97b9-3bed61646304)
+
+Step 6: Go to Settings screen
+![5-1](https://github.com/user-attachments/assets/7915e4b5-c11d-4d43-96fb-83cac521767a)
+
+Step 7: Go to Leveling screen
+![6-21](https://github.com/user-attachments/assets/1a1e0875-2d85-43e6-aaa0-8dfdc72605db)
+
+Step 8: Go to Tramming. The printer will measure the center point and all four corners of the hot-bed. 
+![7-22](https://github.com/user-attachments/assets/74d36e3e-183c-4b17-a3b3-b2295dc32d7b)
+
+Step 9: The display will inform you on how to turn the respective height adjustment wheels below the hot-bed in order to get it adjusted horizontally. 1 min means 60 secs, which is a full turn. CW means clockwise. CCW means counter-clockwise. Repeat tramming until all corners are plain.
+![8-57](https://github.com/user-attachments/assets/b71d71d8-f2ba-4362-bdcb-f468212f067a)
+
+Step 10: Return to Leveling screen
+![9-57](https://github.com/user-attachments/assets/680c7ff8-6430-47c2-953b-93737550a3ae)
+
 
 
 ### More documentation to be added later...
