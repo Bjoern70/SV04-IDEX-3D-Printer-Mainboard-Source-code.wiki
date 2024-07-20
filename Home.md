@@ -18,7 +18,7 @@ Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 > [!IMPORTANT]
 > Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
 
-### What does this colorful Mesh-view mean?
+### Leveling procedure: What is this colorful Mesh View screen?
 
 This firmware uses 64 probing points in order to compensate uneven print beds. Let's explain this in the context of the leveling procedure:
 
@@ -40,11 +40,9 @@ Step 14 | One important thing left to do is to store the measured values into th
 
 
 
+ ### Move menu: Why does my printer issue warnings?
+| &nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 
+|:----- | :-----|
+After a power-on the extruder positions are unknown to the firmware. The positions have to be obtained by homing. However, there might be situations where homing has to be avoided, e.g. in order not to damage the print-out still residing on the hot-bed. Additionally, in previous firmware versions it occasionally happened that extruders were moving unintended (other than ordered by the user in the move menu) and caused damage to the printer. <br> Therefore a warning sign will show up in the move menu in order to remind you to be careful when the axes have not been homed. <br> Pressing the home button willm initiate homing and remove the warning sign. | ![Sign_58](https://github.com/user-attachments/assets/c2658dcf-004b-4d95-a6be-412df7f00137)
+The warning sign will disappear once all axes have been homed. | ![Homed_58](https://github.com/user-attachments/assets/5d8a9ae5-2131-4759-a221-069c705414ed)
 
-
-
-
-### More documentation to be added later...
-
-![21_preview](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/assets/72707632/052723af-5c5a-456a-9000-86e02c8a674a)
-![58_preview](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/assets/72707632/41bd9087-fee1-4ee1-9e8c-a4bbd0b02cad)
