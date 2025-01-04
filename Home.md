@@ -1,10 +1,10 @@
 
 Welcome to the SV04-IDEX-3D-Printer-Mainboard-Source-code wiki!
 
+### Available Pages: 
 
-Available Pages: 
 * [Firmware-update](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/Firmware-update)
 * [Leveling-procedure](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/Leveling-procedure)
-* Move menu
+* [Move menu](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/Move-menu)
 * New G-Code command M1900 "Restart RTS display variables & reload from EEPROM"
-* New G-Code command M1901 "Call RTS display screen directly"
+* [New G-Code command M1901 "Call RTS display screen directly](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/G%E2%80%90code-M1901-%E2%80%90-Call-RTS-display-screen-directly)
