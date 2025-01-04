@@ -1,4 +1,3 @@
-
 ### Leveling procedure: What is this colorful Mesh View screen?
 
 This firmware uses 64 probing points in order to compensate uneven print beds. Let's explain this in the context of the leveling procedure:
@@ -19,10 +18,3 @@ Step 12 | The printer will probe all 64 measuring points. This will take a while
 Step 13 | Finally the probing results are displayed. The image shows my hot-bed: <br> Each colored rectangle corresponds to a probe point on the hot-bed. <br> The numerical value is the measured height deviation to the center of the hot-bed. <br> Red colors indicate positive deviations, i.e. points that are higher than the center. <br> Green colors indicate negative deviations, i.e. points below the center. <br> The brighter a color is displayed, the greater the amount of height deviation. <br> The geometry of the print bed could be optimized by using a different print plate, <br> but this is not necessary, because the Marlin firmware will compensate measured <br> deviations within the first 2mm of printing.  <br>  <br> Continue to Leveling screen| ![12-81](https://github.com/user-attachments/assets/5bd5c06f-bc1b-4e9a-ab86-9b673db146dc)
 Step 14 | One important thing left to do is to store the measured values into the EEPROM so that they can be retained after switching off the printer. | ![13-22](https://github.com/user-attachments/assets/6037889c-37c7-4fb2-9cf5-fcadeedd7cf8)
 
-
-
- ### Move menu: Why does my printer issue warnings?
-| &nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 
-|:----- | :-----|
-After a power-on the extruder positions are unknown to the firmware. The positions have to be obtained by homing. However, there might be situations where homing has to be avoided, e.g. in order not to damage the print-out still residing on the hot-bed. Additionally, in previous firmware versions it occasionally happened that extruders were moving unintended (other than ordered by the user in the move menu) and caused damage to the printer. <br> Therefore a warning sign will show up in the move menu in order to remind you to be careful when the axes have not been homed. <br> Pressing the home button will initiate homing. | ![Sign_58](https://github.com/user-attachments/assets/c2658dcf-004b-4d95-a6be-412df7f00137)
-The warning sign will disappear once all axes have been homed. | ![Homed_58](https://github.com/user-attachments/assets/5d8a9ae5-2131-4759-a221-069c705414ed)
