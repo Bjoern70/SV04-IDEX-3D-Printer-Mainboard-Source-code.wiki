@@ -9,12 +9,16 @@ Requires RTS_AVAILABLE
 ***
 
 ## Usage
-M1901 R<bool> S<int>
+M1901 R<bool> L<int> S<int>
 
 ***
 
 ### Parameters
 R<bool>   Reset screen locks, e.g. while "Processing, please wait..."
+
+***
+
+L<int>    Set number of last screen displayed. This useful to override return-to-last-screen behaviour. Screen number are listed below.
 
 ***
 
@@ -96,12 +100,14 @@ S<int>    Display RTS screen number
 
 ## Examples
 ----
-                   M1901         Report current screen number to serial interface
+                   M1901           Report current screen number and last screen number to serial interface
 ---- 
-----
-                   M1901 R1 S1   Force main screen display
+---- 
+                   M1901 R1 S1     Force main screen display
 ----
 ----   
-                   M1901 S11     Display in-printing information screen
+                   M1901 S11       Display print information screen
 ----
-
+----   
+                   M1901 S12 L11   Display pause information screen & set print information screen as last screen
+----
