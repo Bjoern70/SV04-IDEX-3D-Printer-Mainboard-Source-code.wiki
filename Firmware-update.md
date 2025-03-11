@@ -3,7 +3,7 @@
 > Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
 
 > [!IMPORTANT]
-> Before updating the firmware: Ensure that your wrote down your current offset data.
+> Before updating the firmware: Ensure that you wrote down your current offset data.
 
 ### After the update: 
 
