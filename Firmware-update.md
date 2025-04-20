@@ -1,7 +1,7 @@
 > [!NOTE]
 > You'll need a working SD-card in order to install the firmware successfully. 
 > Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
-> ### Best practices for working SD-cards:
+> ### Best practices for SD-cards:
 > * Maximum capacity 8GB
 > * FAT32, 4096 sector size
 > * One partition only
