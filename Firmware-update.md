@@ -17,4 +17,4 @@
 1. Run Auto-Leveling -> Save
 
 > [!IMPORTANT]
-> Ensure that you have installed the matching [display software](https://github.com/Bjoern70/SV04-Touchscreen/releases)!
+> Ensure that you have installed the matching [display software!](https://github.com/Bjoern70/SV04-Touchscreen/releases)
