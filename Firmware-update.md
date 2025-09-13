@@ -1,10 +1,16 @@
+### Firmware update process:
+
+Detailed instructions can be found in [Sovol's How-To documentation](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F). <BR>
+[This video shows the firmware update process](https://www.youtube.com/watch?v=yQpjAJxdW_s&t=105s). 
+
 > [!NOTE]
 > You'll need a working SD-card in order to install the firmware successfully. 
-> Detailed instructions can be found in the manufacturer documentation [available here](https://drive.google.com/drive/folders/1tc0MqXnaSEeSl_beIjjDwn_DYMQ2D-7F).
 > ### Best practices for SD-cards:
 > * Maximum capacity 8GB
 > * FAT32, 4096 sector size
 > * One partition only
+> <br>
+> In case of problems using a Linux Live Distro might help to get your card formatted properly.
 
 > [!IMPORTANT]
 > Before updating the firmware: Ensure that you wrote down your current offset data.
