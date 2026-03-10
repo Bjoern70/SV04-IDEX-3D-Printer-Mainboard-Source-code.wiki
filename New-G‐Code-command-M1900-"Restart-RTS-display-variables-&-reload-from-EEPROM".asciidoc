@@ -1,5 +1,5 @@
 ## Description
-Firmware v1.15.1 contains a new g-code command M1900. Default behavior is to set back all RTS display variables to power-up default state & reload saved EEPROM.
+Firmware v1.15.1 contains a new g-code command M1900 that sets back all RTS display variables to the power-up default state & reloads saved data from EEPROM.
 
 ***
 
@@ -10,11 +10,3 @@ Requires RTS_AVAILABLE
 
 ## Usage
 M1900
-
-***
-
-## Examples
-----
-M1900         Restart SV04 printer
----- 
-
