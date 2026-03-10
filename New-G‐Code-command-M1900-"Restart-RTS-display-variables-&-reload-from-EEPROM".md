@@ -1,1 +1,12 @@
-https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/New-G%E2%80%90Code-command-M1900-%22Restart-RTS-display-variables-&-reload-from-EEPROM%22
+## Description
+Firmware v1.15.1 contains a new g-code command M1900 that will call RTS display screens directly.
+
+***
+
+## Notes
+Requires RTS_AVAILABLE
+
+***
+
+## Usage
+M1900
