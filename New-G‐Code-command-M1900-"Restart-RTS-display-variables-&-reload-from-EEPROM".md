@@ -1,2 +1,1 @@
-Default behavior is to set back all RTS display variables to
- * power-up default state & reload saved EEPROM.
+https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki/New-G%E2%80%90Code-command-M1900-%22Restart-RTS-display-variables-&-reload-from-EEPROM%22
