@@ -13,7 +13,7 @@ Detailed instructions can be found in [Sovol's How-To documentation](https://dri
 > In case of problems using a Linux Live Distro might help to get your card formatted properly.
 
 > [!NOTE]
-> Several users have reported update issues related to the filename “firmware.bin,” which were resolved by renaming the firmware file to three-digit names such as “aaa.bin,” “aab.bin,” “aac.bin,” and so on. It’s worth trying this before buying a new SD card.
+> Several users have reported update issues related to the filename "firmware.bin" which were resolved by renaming the firmware file to three-digit names such as "aaa.bin", "aab.bin", "aac.bin" and so on. It’s worth trying this before buying a new SD card.
 
 > [!IMPORTANT]
 > Before updating the firmware: Ensure that you wrote down your current offset data.
